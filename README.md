@@ -37,9 +37,10 @@ npm install
 npm start
 
 ## Screenshot
+<img width="901" height="1146" alt="image" src="https://github.com/user-attachments/assets/6ef68e7d-458c-49fd-9c8e-209b20bd4c98" />
 
-(Add your project screenshot here)
 
 ## Author
-
 Shiva Nandan R
+
+
